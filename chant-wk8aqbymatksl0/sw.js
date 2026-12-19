@@ -1,6 +1,6 @@
 // Keeps the whole book on the device so it opens with no connection.
 // A new copy is fetched quietly when there is a connection, and is used the next time the book is opened.
-const CACHE = 'ycb-ec956ac94d';
+const CACHE = 'ycb-5a9a4bf92c';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
